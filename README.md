@@ -1,4 +1,6 @@
-node-webkit-ace-editor
+# monopoly
+
+monopoly
 ======================
 
 This is a Basic Text Editor(made for quick changes when your not on c9.io)
@@ -23,4 +25,4 @@ This source is ready to build..  follow building instruction from above link
 
 enjoy - Bradley Matusiak - bmatusiak@gmail.com
 
-Star this project @ github https://github.com/brads-tools/node-webkit-ace-editor/stargazers
+Star this project @ github https://github.com/brads-tools/monopoly/stargazers

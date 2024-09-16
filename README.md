@@ -1,4 +1,4 @@
-# garbanzo
+# RezePlayer
 
 monopoly
 ======================
